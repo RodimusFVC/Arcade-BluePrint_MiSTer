@@ -74,13 +74,12 @@ always @(posedge clk_40m) pix_div <= pix_div + 3'd1;
 wire cen_5m = (pix_div == 3'd0);
 
 wire [1:0] cpu_cen_o;
-jtframe_frac_cen #(2) cpu_cen
+frac_cen #(2) cpu_cen
 (
 	.clk(clk_40m),
 	.n(10'd7),
 	.m(10'd80),
-	.cen(cpu_cen_o),
-	.cenb()
+	.cen(cpu_cen_o)
 );
 wire cen_3m5 = cpu_cen_o[0];
 

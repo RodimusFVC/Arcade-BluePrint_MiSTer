@@ -55,7 +55,7 @@ module BluePrint_SND
 );
 
 wire cen_1m25, cen_0m625;
-jtframe_frac_cen #(2) sound_cen
+frac_cen #(2) sound_cen
 (
 	.clk(clk_40m),
 	.n(10'd1),

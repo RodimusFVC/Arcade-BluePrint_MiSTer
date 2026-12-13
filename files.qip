@@ -13,7 +13,7 @@ set_global_assignment -name VERILOG_FILE rtl/mister_custom/pause.v
 set_global_assignment -name VERILOG_FILE rtl/mister_custom/hiscore.v
 # shared input library (controllers.sv)
 set_global_assignment -name SYSTEMVERILOG_FILE rtl/mister_custom/controllers.sv
-set_global_assignment -name VERILOG_FILE rtl/pll/jtframe_frac_cen.v
+set_global_assignment -name SYSTEMVERILOG_FILE rtl/rodimus/frac_cen/frac_cen.sv
 
 set_global_assignment -name SYSTEMVERILOG_FILE rtl/rodimus/t80sv/t80sv_all.sv
 
